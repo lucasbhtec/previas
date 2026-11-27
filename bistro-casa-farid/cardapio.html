@@ -66,7 +66,7 @@
   .hero .container { padding-top: 64px; padding-bottom: 56px; display: flex; flex-direction: column; align-items: flex-start; }
   .selo { width: 120px; height: 120px; border-radius: 50%; object-fit: cover; border: 4px solid var(--claro); box-shadow: 0 16px 40px -14px rgba(0,0,0,.7); background: #fff; margin-bottom: 22px; }
   .hero h1 { font-size: clamp(52px, 13vw, 112px); margin-bottom: 18px; text-shadow: 0 4px 30px rgba(0,0,0,.4); }
-  .hero h1 .risca { font-size: clamp(26px, 5vw, 38px); margin-bottom: 6px; }
+  .hero h1 .risca { font-size: clamp(26px, 5vw, 38px); margin-bottom: .7em; }
   .hero p.texto { font-size: 18px; color: var(--claro-fraco); max-width: 560px; }
   .acoes { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
   .infos { display: flex; flex-wrap: wrap; gap: 10px 22px; margin-top: 30px; font-size: 14px; font-weight: 600; color: var(--claro-fraco); }
@@ -86,7 +86,7 @@
   section { padding: 76px 0; }
   .cabeca { text-align: center; max-width: 680px; margin: 0 auto 40px; }
   .cabeca h2 { font-size: clamp(42px, 9vw, 72px); }
-  .cabeca h2 .risca, .chamada h2 .risca { font-size: clamp(26px, 4.5vw, 40px); margin-bottom: 4px; }
+  .cabeca h2 .risca, .chamada h2 .risca { font-size: clamp(26px, 4.5vw, 40px); margin-bottom: .55em; }
   .ambiente:has(> figure:nth-child(2):last-child) { grid-template-columns: 1fr 1fr; }
   .cabeca p { color: var(--texto-fraco); font-size: 17px; margin-top: 12px; }
   .escura { background: var(--escuro); color: var(--claro); }
@@ -137,7 +137,7 @@
   /* A gente é assim */
   .sobre { display: grid; gap: 34px; align-items: center; }
   .sobre-texto .display { font-size: clamp(42px, 8vw, 66px); margin-bottom: 20px; }
-  .sobre-texto .display .risca { font-size: clamp(26px, 4.5vw, 38px); margin-bottom: 4px; }
+  .sobre-texto .display .risca { font-size: clamp(26px, 4.5vw, 38px); margin-bottom: .55em; }
   .sobre-texto p { font-size: 17.5px; color: var(--texto-fraco); margin-bottom: 14px; max-width: 580px; }
   .sobre-texto p strong { color: var(--texto); }
   .selos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 26px; }
@@ -170,7 +170,7 @@
   /* Conta pro bairro */
   .avaliar-grade { display: grid; gap: 34px; align-items: center; }
   .avaliar-texto .display { font-size: clamp(42px, 8vw, 66px); margin-bottom: 16px; }
-  .avaliar-texto .display .risca { font-size: clamp(26px, 4.5vw, 38px); margin-bottom: 4px; }
+  .avaliar-texto .display .risca { font-size: clamp(26px, 4.5vw, 38px); margin-bottom: .55em; }
   .avaliar-texto > p { font-size: 17px; color: var(--texto-fraco); max-width: 560px; }
   .dicas { list-style: none; display: grid; gap: 14px; margin-top: 24px; }
   .dicas li { display: flex; gap: 12px; align-items: flex-start; font-size: 16px; color: var(--texto-fraco); }
@@ -224,7 +224,7 @@
   .capa { padding: 0; }
   .capa .container { padding-top: 56px; padding-bottom: 48px; }
   .capa h1 { font-size: clamp(54px, 12vw, 104px); margin-bottom: 14px; }
-  .capa h1 .risca { font-size: clamp(26px, 5vw, 38px); margin-bottom: 6px; }
+  .capa h1 .risca { font-size: clamp(26px, 5vw, 38px); margin-bottom: .7em; }
   .capa p { color: var(--claro-fraco); font-size: 17px; max-width: 600px; }
   .capa .acoes { margin-top: 24px; }
   .filtros { position: sticky; top: 68px; z-index: 15; background: var(--papel); border-bottom: 1px solid rgba(0,0,0,.08); box-shadow: 0 10px 24px -22px rgba(0,0,0,.6); }
@@ -304,12 +304,15 @@
 
   <div class="filtros">
     <div class="container">
-      <label class="busca"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg><input id="busca" type="search" placeholder="Buscar: esfiha, kibe…" autocomplete="off" aria-label="Buscar no cardápio"></label>
+      <label class="busca"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg><input id="busca" type="search" placeholder="Buscar: esfiha, kibe, homus…" autocomplete="off" aria-label="Buscar no cardápio"></label>
       <div class="abas" role="tablist" aria-label="Categorias do cardápio">
-        <button class="aba" role="tab" aria-selected="true" data-filtro="todos">Tudo<span>5</span></button>
-        <button class="aba" role="tab" aria-selected="false" data-filtro="pratos">Pratos<span>1</span></button>
-        <button class="aba" role="tab" aria-selected="false" data-filtro="salgados">Salgados<span>3</span></button>
+        <button class="aba" role="tab" aria-selected="true" data-filtro="todos">Tudo<span>20</span></button>
+        <button class="aba" role="tab" aria-selected="false" data-filtro="pratos">Pratos<span>3</span></button>
+        <button class="aba" role="tab" aria-selected="false" data-filtro="pastinhas-e-entradas">Pastinhas e entradas<span>8</span></button>
+        <button class="aba" role="tab" aria-selected="false" data-filtro="salgados">Salgados<span>5</span></button>
+        <button class="aba" role="tab" aria-selected="false" data-filtro="cremes">Cremes<span>2</span></button>
         <button class="aba" role="tab" aria-selected="false" data-filtro="lanches">Lanches<span>1</span></button>
+        <button class="aba" role="tab" aria-selected="false" data-filtro="bebidas">Bebidas<span>1</span></button>
       </div>
     </div>
   </div>
@@ -319,26 +322,57 @@
     <section class="bloco mais">
       <div class="bloco-cabeca"><h2 class="display">Destaques</h2><span>pra abrir o apetite</span></div>
       <div class="grade">
-        <article class="card"><figure><img src="fotos/cardapio/f00.jpg" alt="Prato árabe" loading="lazy"></figure><div class="corpo"><h3>Prato árabe</h3><p>Com salada fresca.</p><div class="rodape-item"><span></span><a class="pedir" href="https://wa.me/5531994708621?text=Ol%C3%A1%21%20Vi%20o%20card%C3%A1pio%20no%20site%20e%20queria%20pedir%3A%20Prato%20%C3%A1rabe" target="_blank" rel="noopener">Pedir</a></div></div></article>
-        <article class="card"><figure><img src="fotos/cardapio/f02.jpg" alt="Esfiha" loading="lazy"></figure><div class="corpo"><h3>Esfiha</h3><p></p><div class="rodape-item"><span></span><a class="pedir" href="https://wa.me/5531994708621?text=Ol%C3%A1%21%20Vi%20o%20card%C3%A1pio%20no%20site%20e%20queria%20pedir%3A%20Esfiha" target="_blank" rel="noopener">Pedir</a></div></div></article>
-        <article class="card"><figure><img src="fotos/cardapio/f05.jpg" alt="Falafel" loading="lazy"></figure><div class="corpo"><h3>Falafel</h3><p></p><div class="rodape-item"><span></span><a class="pedir" href="https://wa.me/5531994708621?text=Ol%C3%A1%21%20Vi%20o%20card%C3%A1pio%20no%20site%20e%20queria%20pedir%3A%20Falafel" target="_blank" rel="noopener">Pedir</a></div></div></article>
-        <article class="card"><figure><img src="fotos/cardapio/f13.jpg" alt="Kibe" loading="lazy"></figure><div class="corpo"><h3>Kibe</h3><p></p><div class="rodape-item"><span></span><a class="pedir" href="https://wa.me/5531994708621?text=Ol%C3%A1%21%20Vi%20o%20card%C3%A1pio%20no%20site%20e%20queria%20pedir%3A%20Kibe" target="_blank" rel="noopener">Pedir</a></div></div></article>
+        <article class="card"><figure><img src="fotos/cardapio/i15.jpg" alt="Prato árabe" loading="lazy"></figure><div class="corpo"><h3>Prato árabe</h3><p>Kibe frito, arroz com lentilha, homus, muhamara e tabule.</p><div class="rodape-item"><span></span><a class="pedir" href="https://wa.me/5531994708621?text=Ol%C3%A1%21%20Vi%20o%20card%C3%A1pio%20no%20site%20e%20queria%20pedir%3A%20Prato%20%C3%A1rabe" target="_blank" rel="noopener">Pedir</a></div></div></article>
+        <article class="card"><figure><img src="fotos/cardapio/i04.jpg" alt="Combo libanês" loading="lazy"></figure><div class="corpo"><h3>Combo libanês</h3><p>Kibe cru, coalhada seca, muhamara, babaghanuj e homus.</p><div class="rodape-item"><span></span><a class="pedir" href="https://wa.me/5531994708621?text=Ol%C3%A1%21%20Vi%20o%20card%C3%A1pio%20no%20site%20e%20queria%20pedir%3A%20Combo%20liban%C3%AAs" target="_blank" rel="noopener">Pedir</a></div></div></article>
+        <article class="card"><figure><img src="fotos/cardapio/i14.jpg" alt="Arroz com lentilha e kafta" loading="lazy"></figure><div class="corpo"><h3>Arroz com lentilha e kafta</h3><p>Com homus, babaghanuj e fatuche.</p><div class="rodape-item"><span></span><a class="pedir" href="https://wa.me/5531994708621?text=Ol%C3%A1%21%20Vi%20o%20card%C3%A1pio%20no%20site%20e%20queria%20pedir%3A%20Arroz%20com%20lentilha%20e%20kafta" target="_blank" rel="noopener">Pedir</a></div></div></article>
+        <article class="card"><figure><img src="fotos/cardapio/i11.jpg" alt="Esfiha fechada" loading="lazy"></figure><div class="corpo"><h3>Esfiha fechada</h3><p>Cada peça feita à mão, uma a uma.</p><div class="rodape-item"><span></span><a class="pedir" href="https://wa.me/5531994708621?text=Ol%C3%A1%21%20Vi%20o%20card%C3%A1pio%20no%20site%20e%20queria%20pedir%3A%20Esfiha%20fechada" target="_blank" rel="noopener">Pedir</a></div></div></article>
+        <article class="card"><figure><img src="fotos/cardapio/i19.jpg" alt="Xixbarak" loading="lazy"></figure><div class="corpo"><h3>Xixbarak</h3><p>Massa recheada, parecida com capeletti, cozida na coalhada.</p><div class="rodape-item"><span></span><a class="pedir" href="https://wa.me/5531994708621?text=Ol%C3%A1%21%20Vi%20o%20card%C3%A1pio%20no%20site%20e%20queria%20pedir%3A%20Xixbarak" target="_blank" rel="noopener">Pedir</a></div></div></article>
+        <article class="card"><figure><img src="fotos/cardapio/i18.jpg" alt="Kibe cru" loading="lazy"></figure><div class="corpo"><h3>Kibe cru</h3><p></p><div class="rodape-item"><span></span><a class="pedir" href="https://wa.me/5531994708621?text=Ol%C3%A1%21%20Vi%20o%20card%C3%A1pio%20no%20site%20e%20queria%20pedir%3A%20Kibe%20cru" target="_blank" rel="noopener">Pedir</a></div></div></article>
       </div>
     </section>
     <section class="bloco" id="pratos" data-grupo="pratos">
-      <div class="bloco-cabeca"><h2 class="display">Pratos</h2><span>1 opção</span></div>
+      <div class="bloco-cabeca"><h2 class="display">Pratos</h2><span>3 opções</span></div>
+      <p class="bloco-nota">no almoço, de segunda a sábado</p>
       <div class="grade">
-        <article class="card" data-busca="prato arabe com salada fresca."><figure><img src="fotos/cardapio/f00.jpg" alt="Prato árabe" loading="lazy"></figure><div class="corpo"><h3>Prato árabe</h3><p>Com salada fresca.</p><div class="rodape-item"><span></span><a class="pedir" href="https://wa.me/5531994708621?text=Ol%C3%A1%21%20Vi%20o%20card%C3%A1pio%20no%20site%20e%20queria%20pedir%3A%20Prato%20%C3%A1rabe" target="_blank" rel="noopener">Pedir</a></div></div></article>
+        <article class="card" data-busca="prato arabe kibe frito, arroz com lentilha, homus, muhamara e tabule."><figure><img src="fotos/cardapio/i15.jpg" alt="Prato árabe" loading="lazy"></figure><div class="corpo"><h3>Prato árabe</h3><p>Kibe frito, arroz com lentilha, homus, muhamara e tabule.</p><div class="rodape-item"><span></span><a class="pedir" href="https://wa.me/5531994708621?text=Ol%C3%A1%21%20Vi%20o%20card%C3%A1pio%20no%20site%20e%20queria%20pedir%3A%20Prato%20%C3%A1rabe" target="_blank" rel="noopener">Pedir</a></div></div></article>
+        <article class="card" data-busca="arroz com lentilha e kafta com homus, babaghanuj e fatuche."><figure><img src="fotos/cardapio/i14.jpg" alt="Arroz com lentilha e kafta" loading="lazy"></figure><div class="corpo"><h3>Arroz com lentilha e kafta</h3><p>Com homus, babaghanuj e fatuche.</p><div class="rodape-item"><span></span><a class="pedir" href="https://wa.me/5531994708621?text=Ol%C3%A1%21%20Vi%20o%20card%C3%A1pio%20no%20site%20e%20queria%20pedir%3A%20Arroz%20com%20lentilha%20e%20kafta" target="_blank" rel="noopener">Pedir</a></div></div></article>
+        <article class="card" data-busca="xixbarak massa recheada, parecida com capeletti, cozida na coalhada."><figure><img src="fotos/cardapio/i19.jpg" alt="Xixbarak" loading="lazy"></figure><div class="corpo"><h3>Xixbarak</h3><p>Massa recheada, parecida com capeletti, cozida na coalhada.</p><div class="rodape-item"><span></span><a class="pedir" href="https://wa.me/5531994708621?text=Ol%C3%A1%21%20Vi%20o%20card%C3%A1pio%20no%20site%20e%20queria%20pedir%3A%20Xixbarak" target="_blank" rel="noopener">Pedir</a></div></div></article>
       </div>
     </section>
-    <section class="bloco" id="salgados" data-grupo="salgados">
-      <div class="bloco-cabeca"><h2 class="display">Salgados</h2><span>3 opções</span></div>
-      <p class="bloco-nota">também por encomenda</p>
+    <section class="bloco" id="pastinhas-e-entradas" data-grupo="pastinhas-e-entradas">
+      <div class="bloco-cabeca"><h2 class="display">Pastinhas e entradas</h2><span>8 opções</span></div>
       <div class="grade">
-        <article class="card" data-busca="esfiha "><figure><img src="fotos/cardapio/f02.jpg" alt="Esfiha" loading="lazy"></figure><div class="corpo"><h3>Esfiha</h3><p></p><div class="rodape-item"><span></span><a class="pedir" href="https://wa.me/5531994708621?text=Ol%C3%A1%21%20Vi%20o%20card%C3%A1pio%20no%20site%20e%20queria%20pedir%3A%20Esfiha" target="_blank" rel="noopener">Pedir</a></div></div></article>
-        <article class="card" data-busca="falafel "><figure><img src="fotos/cardapio/f05.jpg" alt="Falafel" loading="lazy"></figure><div class="corpo"><h3>Falafel</h3><p></p><div class="rodape-item"><span></span><a class="pedir" href="https://wa.me/5531994708621?text=Ol%C3%A1%21%20Vi%20o%20card%C3%A1pio%20no%20site%20e%20queria%20pedir%3A%20Falafel" target="_blank" rel="noopener">Pedir</a></div></div></article>
-        <article class="card" data-busca="kibe "><figure><img src="fotos/cardapio/f13.jpg" alt="Kibe" loading="lazy"></figure><div class="corpo"><h3>Kibe</h3><p></p><div class="rodape-item"><span></span><a class="pedir" href="https://wa.me/5531994708621?text=Ol%C3%A1%21%20Vi%20o%20card%C3%A1pio%20no%20site%20e%20queria%20pedir%3A%20Kibe" target="_blank" rel="noopener">Pedir</a></div></div></article>
+        <article class="card" data-busca="combo libanes kibe cru, coalhada seca, muhamara, babaghanuj e homus."><figure><img src="fotos/cardapio/i04.jpg" alt="Combo libanês" loading="lazy"></figure><div class="corpo"><h3>Combo libanês</h3><p>Kibe cru, coalhada seca, muhamara, babaghanuj e homus.</p><div class="rodape-item"><span></span><a class="pedir" href="https://wa.me/5531994708621?text=Ol%C3%A1%21%20Vi%20o%20card%C3%A1pio%20no%20site%20e%20queria%20pedir%3A%20Combo%20liban%C3%AAs" target="_blank" rel="noopener">Pedir</a></div></div></article>
+        <article class="card" data-busca="kibe cru "><figure><img src="fotos/cardapio/i18.jpg" alt="Kibe cru" loading="lazy"></figure><div class="corpo"><h3>Kibe cru</h3><p></p><div class="rodape-item"><span></span><a class="pedir" href="https://wa.me/5531994708621?text=Ol%C3%A1%21%20Vi%20o%20card%C3%A1pio%20no%20site%20e%20queria%20pedir%3A%20Kibe%20cru" target="_blank" rel="noopener">Pedir</a></div></div></article>
       </div>
+      <ul class="lista">
+          <li data-busca="homus grao-de-bico com tahine."><div><h3>Homus</h3><p>Grão-de-bico com tahine.</p></div><div class="lado"><span></span><a class="pedir" href="https://wa.me/5531994708621?text=Ol%C3%A1%21%20Vi%20o%20card%C3%A1pio%20no%20site%20e%20queria%20pedir%3A%20Homus" target="_blank" rel="noopener">Pedir</a></div></li>
+          <li data-busca="babaghanuj berinjela defumada com tahine."><div><h3>Babaghanuj</h3><p>Berinjela defumada com tahine.</p></div><div class="lado"><span></span><a class="pedir" href="https://wa.me/5531994708621?text=Ol%C3%A1%21%20Vi%20o%20card%C3%A1pio%20no%20site%20e%20queria%20pedir%3A%20Babaghanuj" target="_blank" rel="noopener">Pedir</a></div></li>
+          <li data-busca="muhamara pasta de pimentao vermelho."><div><h3>Muhamara</h3><p>Pasta de pimentão vermelho.</p></div><div class="lado"><span></span><a class="pedir" href="https://wa.me/5531994708621?text=Ol%C3%A1%21%20Vi%20o%20card%C3%A1pio%20no%20site%20e%20queria%20pedir%3A%20Muhamara" target="_blank" rel="noopener">Pedir</a></div></li>
+          <li data-busca="coalhada seca "><div><h3>Coalhada seca</h3></div><div class="lado"><span></span><a class="pedir" href="https://wa.me/5531994708621?text=Ol%C3%A1%21%20Vi%20o%20card%C3%A1pio%20no%20site%20e%20queria%20pedir%3A%20Coalhada%20seca" target="_blank" rel="noopener">Pedir</a></div></li>
+          <li data-busca="tabule "><div><h3>Tabule</h3></div><div class="lado"><span></span><a class="pedir" href="https://wa.me/5531994708621?text=Ol%C3%A1%21%20Vi%20o%20card%C3%A1pio%20no%20site%20e%20queria%20pedir%3A%20Tabule" target="_blank" rel="noopener">Pedir</a></div></li>
+          <li data-busca="fatuche "><div><h3>Fatuche</h3></div><div class="lado"><span></span><a class="pedir" href="https://wa.me/5531994708621?text=Ol%C3%A1%21%20Vi%20o%20card%C3%A1pio%20no%20site%20e%20queria%20pedir%3A%20Fatuche" target="_blank" rel="noopener">Pedir</a></div></li>
+      </ul>
+    </section>
+    <section class="bloco" id="salgados" data-grupo="salgados">
+      <div class="bloco-cabeca"><h2 class="display">Salgados</h2><span>5 opções</span></div>
+      <p class="bloco-nota">também por encomenda, com retirada no Prado</p>
+      <div class="grade">
+        <article class="card" data-busca="esfiha aberta feita a mao, producao artesanal."><figure><img src="fotos/cardapio/i09.jpg" alt="Esfiha aberta" loading="lazy"></figure><div class="corpo"><h3>Esfiha aberta</h3><p>Feita à mão, produção artesanal.</p><div class="rodape-item"><span></span><a class="pedir" href="https://wa.me/5531994708621?text=Ol%C3%A1%21%20Vi%20o%20card%C3%A1pio%20no%20site%20e%20queria%20pedir%3A%20Esfiha%20aberta" target="_blank" rel="noopener">Pedir</a></div></div></article>
+        <article class="card" data-busca="esfiha fechada cada peca feita a mao, uma a uma."><figure><img src="fotos/cardapio/i11.jpg" alt="Esfiha fechada" loading="lazy"></figure><div class="corpo"><h3>Esfiha fechada</h3><p>Cada peça feita à mão, uma a uma.</p><div class="rodape-item"><span></span><a class="pedir" href="https://wa.me/5531994708621?text=Ol%C3%A1%21%20Vi%20o%20card%C3%A1pio%20no%20site%20e%20queria%20pedir%3A%20Esfiha%20fechada" target="_blank" rel="noopener">Pedir</a></div></div></article>
+        <article class="card" data-busca="falafel "><figure><img src="fotos/cardapio/f05.jpg" alt="Falafel" loading="lazy"></figure><div class="corpo"><h3>Falafel</h3><p></p><div class="rodape-item"><span></span><a class="pedir" href="https://wa.me/5531994708621?text=Ol%C3%A1%21%20Vi%20o%20card%C3%A1pio%20no%20site%20e%20queria%20pedir%3A%20Falafel" target="_blank" rel="noopener">Pedir</a></div></div></article>
+        <article class="card" data-busca="kibe frito "><figure><img src="fotos/cardapio/f13.jpg" alt="Kibe frito" loading="lazy"></figure><div class="corpo"><h3>Kibe frito</h3><p></p><div class="rodape-item"><span></span><a class="pedir" href="https://wa.me/5531994708621?text=Ol%C3%A1%21%20Vi%20o%20card%C3%A1pio%20no%20site%20e%20queria%20pedir%3A%20Kibe%20frito" target="_blank" rel="noopener">Pedir</a></div></div></article>
+      </div>
+      <ul class="lista">
+          <li data-busca="coxinha "><div><h3>Coxinha</h3></div><div class="lado"><span></span><a class="pedir" href="https://wa.me/5531994708621?text=Ol%C3%A1%21%20Vi%20o%20card%C3%A1pio%20no%20site%20e%20queria%20pedir%3A%20Coxinha" target="_blank" rel="noopener">Pedir</a></div></li>
+      </ul>
+    </section>
+    <section class="bloco" id="cremes" data-grupo="cremes">
+      <div class="bloco-cabeca"><h2 class="display">Cremes</h2><span>2 opções</span></div>
+      <ul class="lista">
+          <li data-busca="creme de moranga com carne seca "><div><h3>Creme de moranga com carne seca</h3></div><div class="lado"><span></span><a class="pedir" href="https://wa.me/5531994708621?text=Ol%C3%A1%21%20Vi%20o%20card%C3%A1pio%20no%20site%20e%20queria%20pedir%3A%20Creme%20de%20moranga%20com%20carne%20seca" target="_blank" rel="noopener">Pedir</a></div></li>
+          <li data-busca="creme de ervilha com ossobuco "><div><h3>Creme de ervilha com ossobuco</h3></div><div class="lado"><span></span><a class="pedir" href="https://wa.me/5531994708621?text=Ol%C3%A1%21%20Vi%20o%20card%C3%A1pio%20no%20site%20e%20queria%20pedir%3A%20Creme%20de%20ervilha%20com%20ossobuco" target="_blank" rel="noopener">Pedir</a></div></li>
+      </ul>
     </section>
     <section class="bloco" id="lanches" data-grupo="lanches">
       <div class="bloco-cabeca"><h2 class="display">Lanches</h2><span>1 opção</span></div>
@@ -346,8 +380,14 @@
           <li data-busca="shawarma "><div><h3>Shawarma</h3></div><div class="lado"><span></span><a class="pedir" href="https://wa.me/5531994708621?text=Ol%C3%A1%21%20Vi%20o%20card%C3%A1pio%20no%20site%20e%20queria%20pedir%3A%20Shawarma" target="_blank" rel="noopener">Pedir</a></div></li>
       </ul>
     </section>
+    <section class="bloco" id="bebidas" data-grupo="bebidas">
+      <div class="bloco-cabeca"><h2 class="display">Bebidas</h2><span>1 opção</span></div>
+      <ul class="lista">
+          <li data-busca="cerveja libanesa "><div><h3>Cerveja libanesa</h3></div><div class="lado"><span></span><a class="pedir" href="https://wa.me/5531994708621?text=Ol%C3%A1%21%20Vi%20o%20card%C3%A1pio%20no%20site%20e%20queria%20pedir%3A%20Cerveja%20libanesa" target="_blank" rel="noopener">Pedir</a></div></li>
+      </ul>
+    </section>
       <p class="vazio" id="vazio" hidden>Não achei nada com esse nome. Chama no WhatsApp que a gente te fala o que tem hoje.</p>
-      <p class="fonte-cardapio">Itens do Google Maps do restaurante. Pergunte no WhatsApp o que tem hoje e os preços.</p>
+      <p class="fonte-cardapio">Itens das fotos e posts do Bistrô Casa Farid no Instagram e no Google. O cardápio muda: pergunte no WhatsApp o que tem hoje e os preços.</p>
     </div>
   </div>
 
