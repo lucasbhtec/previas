@@ -69,7 +69,7 @@
   .hero .container { padding-top: 64px; padding-bottom: 56px; display: flex; flex-direction: column; align-items: flex-start; }
   .selo { width: 120px; height: 120px; border-radius: 50%; object-fit: cover; border: 4px solid var(--claro); box-shadow: 0 16px 40px -14px rgba(0,0,0,.7); background: #fff; margin-bottom: 22px; }
   .hero h1 { font-size: clamp(52px, 13vw, 112px); margin-bottom: 18px; text-shadow: 0 4px 30px rgba(0,0,0,.4); }
-  .hero h1 .risca { font-size: clamp(26px, 5vw, 38px); margin-bottom: .7em; }
+  .hero h1 .risca { font-size: clamp(26px, 5vw, 38px); margin-bottom: calc(clamp(52px, 13vw, 112px) * .36); }
   .hero p.texto { font-size: 18px; color: var(--claro-fraco); max-width: 560px; }
   .acoes { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
   .infos { display: flex; flex-wrap: wrap; gap: 10px 22px; margin-top: 30px; font-size: 14px; font-weight: 600; color: var(--claro-fraco); }
@@ -89,7 +89,8 @@
   section { padding: 76px 0; }
   .cabeca { text-align: center; max-width: 680px; margin: 0 auto 40px; }
   .cabeca h2 { font-size: clamp(42px, 9vw, 72px); }
-  .cabeca h2 .risca, .chamada h2 .risca { font-size: clamp(26px, 4.5vw, 40px); margin-bottom: .55em; }
+  .cabeca h2 .risca, .chamada h2 .risca { font-size: clamp(26px, 4.5vw, 40px); margin-bottom: calc(clamp(42px, 9vw, 72px) * .46); }
+  .chamada h2 .risca { margin-bottom: calc(clamp(44px, 10vw, 84px) * .46); }
   .ambiente:has(> figure:nth-child(2):last-child) { grid-template-columns: 1fr 1fr; }
   .cabeca p { color: var(--texto-fraco); font-size: 17px; margin-top: 12px; }
   .escura { background: var(--escuro); color: var(--claro); }
@@ -140,7 +141,7 @@
   /* A gente é assim */
   .sobre { display: grid; gap: 34px; align-items: center; }
   .sobre-texto .display { font-size: clamp(42px, 8vw, 66px); margin-bottom: 20px; }
-  .sobre-texto .display .risca { font-size: clamp(26px, 4.5vw, 38px); margin-bottom: .55em; }
+  .sobre-texto .display .risca { font-size: clamp(26px, 4.5vw, 38px); margin-bottom: calc(clamp(42px, 8vw, 66px) * .46); }
   .sobre-texto p { font-size: 17.5px; color: var(--texto-fraco); margin-bottom: 14px; max-width: 580px; }
   .sobre-texto p strong { color: var(--texto); }
   .selos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 26px; }
@@ -173,7 +174,7 @@
   /* Conta pro bairro */
   .avaliar-grade { display: grid; gap: 34px; align-items: center; }
   .avaliar-texto .display { font-size: clamp(42px, 8vw, 66px); margin-bottom: 16px; }
-  .avaliar-texto .display .risca { font-size: clamp(26px, 4.5vw, 38px); margin-bottom: .55em; }
+  .avaliar-texto .display .risca { font-size: clamp(26px, 4.5vw, 38px); margin-bottom: calc(clamp(42px, 8vw, 66px) * .46); }
   .avaliar-texto > p { font-size: 17px; color: var(--texto-fraco); max-width: 560px; }
   .dicas { list-style: none; display: grid; gap: 14px; margin-top: 24px; }
   .dicas li { display: flex; gap: 12px; align-items: flex-start; font-size: 16px; color: var(--texto-fraco); }
@@ -265,7 +266,7 @@
       <div class="sobre-texto">
         <h2 class="display"><span class="risca">a gente é assim</span>Do Líbano <em>pro Prado</em></h2>
         <p>O Bistrô Casa Farid serve culinária tradicional libanesa na Rua Turquesa, no Prado, com salgados e pratos todos os dias de segunda a sexta, e no sábado até o almoço.</p>
-        <p>No almoço tem prato árabe, arroz com lentilha com kafta, xixbarak e o <strong>combo libanês</strong>, com kibe cru, coalhada seca, muhamara, babaghanuj e homus. A esfiha, aberta ou fechada, é feita à mão, uma a uma.</p>
+        <p>No almoço tem prato árabe, com arroz de lentilha ou de aletria, duas pastas, carne, pão e tabule. Tem também o <strong>combo libanês</strong>, esfiha de carne, acelga ou chanclix, mini esfiha, mini kibe e shawarma.</p>
         <p>Também aceita encomenda, com retirada no Prado. É só chamar no WhatsApp.</p>
         <div class="selos">
           <div><b>4,8</b><span>no Google, com 53 avaliações</span></div>
@@ -305,14 +306,14 @@
 
   <section id="cardapio">
     <div class="container">
-      <div class="cabeca"><h2 class="display"><span class="risca">pra abrir o apetite</span>Do <em>Líbano</em></h2><p>Prato árabe, pastinhas, esfiha feita à mão e muito mais.</p></div>
+      <div class="cabeca"><h2 class="display"><span class="risca">pra abrir o apetite</span>Do <em>Líbano</em></h2><p>Prato árabe, pastas, esfiha e salgados, com o preço de cada um.</p></div>
       <div class="cards">
-        <article class="card"><figure><img src="fotos/cardapio/i15.jpg" alt="Prato árabe" loading="lazy"></figure><div class="corpo"><h3>Prato árabe</h3><p>Kibe frito, arroz com lentilha, homus, muhamara e tabule.</p><div class="rodape-item"><span></span><a class="pedir" href="https://wa.me/5531994708621?text=Ol%C3%A1%21%20Vi%20o%20card%C3%A1pio%20no%20site%20e%20queria%20pedir%3A%20Prato%20%C3%A1rabe" target="_blank" rel="noopener">Pedir</a></div></div></article>
-        <article class="card"><figure><img src="fotos/cardapio/i04.jpg" alt="Combo libanês" loading="lazy"></figure><div class="corpo"><h3>Combo libanês</h3><p>Kibe cru, coalhada seca, muhamara, babaghanuj e homus.</p><div class="rodape-item"><span></span><a class="pedir" href="https://wa.me/5531994708621?text=Ol%C3%A1%21%20Vi%20o%20card%C3%A1pio%20no%20site%20e%20queria%20pedir%3A%20Combo%20liban%C3%AAs" target="_blank" rel="noopener">Pedir</a></div></div></article>
-        <article class="card"><figure><img src="fotos/cardapio/i14.jpg" alt="Arroz com lentilha e kafta" loading="lazy"></figure><div class="corpo"><h3>Arroz com lentilha e kafta</h3><p>Com homus, babaghanuj e fatuche.</p><div class="rodape-item"><span></span><a class="pedir" href="https://wa.me/5531994708621?text=Ol%C3%A1%21%20Vi%20o%20card%C3%A1pio%20no%20site%20e%20queria%20pedir%3A%20Arroz%20com%20lentilha%20e%20kafta" target="_blank" rel="noopener">Pedir</a></div></div></article>
-        <article class="card"><figure><img src="fotos/cardapio/i11.jpg" alt="Esfiha fechada" loading="lazy"></figure><div class="corpo"><h3>Esfiha fechada</h3><p>Cada peça feita à mão, uma a uma.</p><div class="rodape-item"><span></span><a class="pedir" href="https://wa.me/5531994708621?text=Ol%C3%A1%21%20Vi%20o%20card%C3%A1pio%20no%20site%20e%20queria%20pedir%3A%20Esfiha%20fechada" target="_blank" rel="noopener">Pedir</a></div></div></article>
-        <article class="card"><figure><img src="fotos/cardapio/i19.jpg" alt="Xixbarak" loading="lazy"></figure><div class="corpo"><h3>Xixbarak</h3><p>Massa recheada, parecida com capeletti, cozida na coalhada.</p><div class="rodape-item"><span></span><a class="pedir" href="https://wa.me/5531994708621?text=Ol%C3%A1%21%20Vi%20o%20card%C3%A1pio%20no%20site%20e%20queria%20pedir%3A%20Xixbarak" target="_blank" rel="noopener">Pedir</a></div></div></article>
-        <article class="card"><figure><img src="fotos/cardapio/i18.jpg" alt="Kibe cru" loading="lazy"></figure><div class="corpo"><h3>Kibe cru</h3><p></p><div class="rodape-item"><span></span><a class="pedir" href="https://wa.me/5531994708621?text=Ol%C3%A1%21%20Vi%20o%20card%C3%A1pio%20no%20site%20e%20queria%20pedir%3A%20Kibe%20cru" target="_blank" rel="noopener">Pedir</a></div></div></article>
+        <article class="card"><figure><img src="fotos/cardapio/d00.jpg" alt="Prato Árabe" loading="lazy"></figure><div class="corpo"><h3>Prato Árabe</h3><p>Arroz de lentilha ou Arroz de aletria, 2 opções de pastas, 1 opção de carne, pão e tabule.</p><div class="rodape-item"><span class="preco"><small>R$</small>48,90</span><a class="pedir" href="https://wa.me/5531994708621?text=Ol%C3%A1%21%20Vi%20o%20card%C3%A1pio%20no%20site%20e%20queria%20pedir%3A%20Prato%20%C3%81rabe" target="_blank" rel="noopener">Pedir</a></div></div></article>
+        <article class="card"><figure><img src="fotos/cardapio/i04.jpg" alt="Combo libanês" loading="lazy"></figure><div class="corpo"><h3>Combo libanês</h3><p>Kibe cru, coalhada seca, muhamara, babaghanuj e homus.</p><div class="rodape-item"><span class="preco consultar">Consultar</span><a class="pedir" href="https://wa.me/5531994708621?text=Ol%C3%A1%21%20Vi%20o%20card%C3%A1pio%20no%20site%20e%20queria%20pedir%3A%20Combo%20liban%C3%AAs" target="_blank" rel="noopener">Pedir</a></div></div></article>
+        <article class="card"><figure><img src="fotos/cardapio/d01.jpg" alt="Mini esfihas" loading="lazy"></figure><div class="corpo"><h3>Mini esfihas</h3><p>12 unidades.</p><div class="rodape-item"><span class="preco"><small>R$</small>39,90</span><a class="pedir" href="https://wa.me/5531994708621?text=Ol%C3%A1%21%20Vi%20o%20card%C3%A1pio%20no%20site%20e%20queria%20pedir%3A%20Mini%20esfihas" target="_blank" rel="noopener">Pedir</a></div></div></article>
+        <article class="card"><figure><img src="fotos/cardapio/d02.jpg" alt="Mini kibe" loading="lazy"></figure><div class="corpo"><h3>Mini kibe</h3><p>15 unidades.</p><div class="rodape-item"><span class="preco"><small>R$</small>54,90</span><a class="pedir" href="https://wa.me/5531994708621?text=Ol%C3%A1%21%20Vi%20o%20card%C3%A1pio%20no%20site%20e%20queria%20pedir%3A%20Mini%20kibe" target="_blank" rel="noopener">Pedir</a></div></div></article>
+        <article class="card"><figure><img src="fotos/cardapio/i14.jpg" alt="Arroz com lentilha e kafta" loading="lazy"></figure><div class="corpo"><h3>Arroz com lentilha e kafta</h3><p>Com homus, babaghanuj e fatuche.</p><div class="rodape-item"><span class="preco consultar">Consultar</span><a class="pedir" href="https://wa.me/5531994708621?text=Ol%C3%A1%21%20Vi%20o%20card%C3%A1pio%20no%20site%20e%20queria%20pedir%3A%20Arroz%20com%20lentilha%20e%20kafta" target="_blank" rel="noopener">Pedir</a></div></div></article>
+        <article class="card"><figure><img src="fotos/cardapio/i18.jpg" alt="Kibe cru" loading="lazy"></figure><div class="corpo"><h3>Kibe cru</h3><p>Carne de primeira, triguilho, sal, condimentos árabes, cebola e hortelã.</p><div class="rodape-item"><span class="preco"><small>R$</small>32,90</span><a class="pedir" href="https://wa.me/5531994708621?text=Ol%C3%A1%21%20Vi%20o%20card%C3%A1pio%20no%20site%20e%20queria%20pedir%3A%20Kibe%20cru" target="_blank" rel="noopener">Pedir</a></div></div></article>
       </div>
       <div class="ver-tudo"><a class="btn btn-cor" href="cardapio.html">Ver o cardápio completo</a></div>
     </div>
@@ -339,7 +340,7 @@
         <h2 class="display"><span class="risca">comeu bem?</span>Conta pro <em>bairro</em></h2>
         <p>Quem traz gente nova pra Bistrô Casa Farid é você, contando como foi. Uma avaliação no Google ajuda muito quem ainda não conhece a casa a decidir onde comer hoje.</p>
         <ul class="dicas">
-          <li><span class="n">1</span><span><b>O que você pediu?</b> Prato árabe, Combo libanês… quem lê quer saber.</span></li>
+          <li><span class="n">1</span><span><b>O que você pediu?</b> Prato Árabe, Combo libanês… quem lê quer saber.</span></li>
           <li><span class="n">2</span><span><b>Como foi?</b> A comida, o atendimento, o tempo de espera, o lugar.</span></li>
           <li><span class="n">3</span><span><b>Voltaria?</b> Pode ser sincero. Elogio e crítica, a gente lê tudo.</span></li>
         </ul>

@@ -69,7 +69,7 @@
   .hero .container { padding-top: 64px; padding-bottom: 56px; display: flex; flex-direction: column; align-items: flex-start; }
   .selo { width: 120px; height: 120px; border-radius: 50%; object-fit: cover; border: 4px solid var(--claro); box-shadow: 0 16px 40px -14px rgba(0,0,0,.7); background: #fff; margin-bottom: 22px; }
   .hero h1 { font-size: clamp(52px, 13vw, 112px); margin-bottom: 18px; text-shadow: 0 4px 30px rgba(0,0,0,.4); }
-  .hero h1 .risca { font-size: clamp(26px, 5vw, 38px); margin-bottom: .7em; }
+  .hero h1 .risca { font-size: clamp(26px, 5vw, 38px); margin-bottom: calc(clamp(52px, 13vw, 112px) * .36); }
   .hero p.texto { font-size: 18px; color: var(--claro-fraco); max-width: 560px; }
   .acoes { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
   .infos { display: flex; flex-wrap: wrap; gap: 10px 22px; margin-top: 30px; font-size: 14px; font-weight: 600; color: var(--claro-fraco); }
@@ -89,7 +89,8 @@
   section { padding: 76px 0; }
   .cabeca { text-align: center; max-width: 680px; margin: 0 auto 40px; }
   .cabeca h2 { font-size: clamp(42px, 9vw, 72px); }
-  .cabeca h2 .risca, .chamada h2 .risca { font-size: clamp(26px, 4.5vw, 40px); margin-bottom: .55em; }
+  .cabeca h2 .risca, .chamada h2 .risca { font-size: clamp(26px, 4.5vw, 40px); margin-bottom: calc(clamp(42px, 9vw, 72px) * .46); }
+  .chamada h2 .risca { margin-bottom: calc(clamp(44px, 10vw, 84px) * .46); }
   .ambiente:has(> figure:nth-child(2):last-child) { grid-template-columns: 1fr 1fr; }
   .cabeca p { color: var(--texto-fraco); font-size: 17px; margin-top: 12px; }
   .escura { background: var(--escuro); color: var(--claro); }
@@ -140,7 +141,7 @@
   /* A gente é assim */
   .sobre { display: grid; gap: 34px; align-items: center; }
   .sobre-texto .display { font-size: clamp(42px, 8vw, 66px); margin-bottom: 20px; }
-  .sobre-texto .display .risca { font-size: clamp(26px, 4.5vw, 38px); margin-bottom: .55em; }
+  .sobre-texto .display .risca { font-size: clamp(26px, 4.5vw, 38px); margin-bottom: calc(clamp(42px, 8vw, 66px) * .46); }
   .sobre-texto p { font-size: 17.5px; color: var(--texto-fraco); margin-bottom: 14px; max-width: 580px; }
   .sobre-texto p strong { color: var(--texto); }
   .selos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 26px; }
@@ -173,7 +174,7 @@
   /* Conta pro bairro */
   .avaliar-grade { display: grid; gap: 34px; align-items: center; }
   .avaliar-texto .display { font-size: clamp(42px, 8vw, 66px); margin-bottom: 16px; }
-  .avaliar-texto .display .risca { font-size: clamp(26px, 4.5vw, 38px); margin-bottom: .55em; }
+  .avaliar-texto .display .risca { font-size: clamp(26px, 4.5vw, 38px); margin-bottom: calc(clamp(42px, 8vw, 66px) * .46); }
   .avaliar-texto > p { font-size: 17px; color: var(--texto-fraco); max-width: 560px; }
   .dicas { list-style: none; display: grid; gap: 14px; margin-top: 24px; }
   .dicas li { display: flex; gap: 12px; align-items: flex-start; font-size: 16px; color: var(--texto-fraco); }
